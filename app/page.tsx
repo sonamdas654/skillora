@@ -32,7 +32,13 @@ export const revalidate = 900;
 // puts the real starting price in the snippet.
 export const metadata = {
   alternates: { canonical: "/" },
-  title: "Website Development & AI Automation Company in India | Skilloura",
+  // Brand first, deliberately. Google answers a search for "skilloura" with
+  // "These are results for skillora" and rewrites the query, because nine
+  // other companies answer to that spelling. The title is one of the places
+  // it reads a site's own name from, and the name was sitting last, behind a
+  // keyword phrase. The keywords are kept — this page averages position 5.6
+  // and that is not worth trading — they simply no longer come first.
+  title: "Skilloura — Website Development & AI Automation Company in India",
   description:
     "Websites, apps and AI automation for growing businesses in India. Get a written scope, timeline and transparent quote before you pay anything. From ₹20,000.",
 };

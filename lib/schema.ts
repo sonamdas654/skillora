@@ -15,6 +15,50 @@ export function organizationSchema() {
     "@type": "Organization",
     "@id": `${BASE}/#organization`,
     name: site.name,
+    // Everything from here to knowsAbout exists to stop Google reading
+    // "Skilloura" as a misspelling of "Skillora".
+    //
+    // Measured in Search Console: the site is indexed (71 pages) and ranks on
+    // page one — the homepage averages position 5.6, the restaurant cost guide
+    // 4.9, the gym guide 6.0. Searching the brand still shows none of it,
+    // because Google answers "skilloura" with "These are results for skillora"
+    // and silently rewrites the query. Force it off with &nfpr=1 and the site
+    // is result number one with sitelinks and a knowledge panel.
+    //
+    // The cause is a crowded name: skillora.ai, skillora.co.in,
+    // skillora.services, skilloraacademy.in, skillora.live, skillorai.in,
+    // skilloraindia.com, a LinkedIn page and a Play Store app all answer to
+    // "Skillora", and one letter separates them from this business. Against
+    // that, Google treats the rarer spelling as a typo.
+    //
+    // A spell correction is dropped once Google is confident the term names a
+    // real, distinct entity. These properties are the part of that confidence
+    // a site can supply itself: an explicit legal name, the spellings that are
+    // the same company, what it does, where it was founded, and a profile it
+    // can corroborate against.
+    legalName: site.name,
+    alternateName: ["Skilloura Digital Services", "Skilloura India"],
+    description: site.positioning,
+    knowsAbout: [
+      "Website development",
+      "Mobile app development",
+      "AI automation",
+      "WhatsApp automation",
+      "Ecommerce development",
+      "Logo and branding design",
+      "Digital marketing",
+      "Data dashboards",
+      "Custom software development",
+    ],
+    foundingLocation: {
+      "@type": "Place",
+      address: {
+        "@type": "PostalAddress",
+        addressLocality: site.locality,
+        addressRegion: "Odisha",
+        addressCountry: "IN",
+      },
+    },
     url: BASE,
     logo: `${BASE}/logo-mark.png`,
     image: `${BASE}/logo-full.png`,
@@ -52,7 +96,13 @@ export function organizationSchema() {
       alumniOf: { "@type": "CollegeOrUniversity", name: "BITS Pilani" },
       worksFor: { "@id": `${BASE}/#organization` },
     },
-    sameAs: [site.googleReviewUrl],
+    // The Business Profile itself, not just its review form. The review link
+    // is a call to action; this is the entity, and it is the one third-party
+    // record of this business that Google already holds and has matched to
+    // the site — the knowledge panel on a &nfpr=1 search proves the match.
+    // Naming it here states the connection rather than leaving Google to
+    // infer it from the address alone.
+    sameAs: [site.googleBusinessUrl, site.googleReviewUrl],
   };
 }
 

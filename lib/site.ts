@@ -24,6 +24,10 @@ export const site = {
   // ("Serving …") and the contact page's Service area card.
   serviceArea: "Odisha, India · remote across India and worldwide",
   googleReviewUrl: "https://g.page/r/CVYteEbTuWymEAI/review",
+  // The same profile without /review: the business entity rather than the
+  // form for leaving a star rating. Used in the Organization schema's sameAs,
+  // where what is wanted is the record Google already holds for this company.
+  googleBusinessUrl: "https://g.page/r/CVYteEbTuWymEAI",
 };
 
 export function whatsappLink(message?: string) {
