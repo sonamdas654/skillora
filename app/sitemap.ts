@@ -43,6 +43,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "/faq",
     "/blog",
     "/get-started",
+    // The one location page. Search Console showed this site ranking for what
+    // it sells and nothing for where it sells it, because no page targeted
+    // the city. One page, not one per town — see the page itself for why.
+    "/website-development-bhubaneswar",
   ].map((p) => ({
     url: `${base}${p}`,
     changeFrequency: "weekly" as const,

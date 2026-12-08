@@ -36,6 +36,9 @@ const company = [
   { href: "/blog", label: "Blog" },
   { href: "/faq", label: "FAQ" },
   { href: "/contact", label: "Contact" },
+  // In the footer so it is linked from every page. A page in the sitemap but
+  // linked from nowhere is a page Google treats as an orphan and crawls last.
+  { href: "/website-development-bhubaneswar", label: "Bhubaneswar & Odisha" },
 ];
 
 const legal = [
