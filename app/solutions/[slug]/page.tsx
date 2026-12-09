@@ -105,7 +105,7 @@ export default async function SolutionPage({
                     title: sol.demoLabel ?? "See it running",
                     body: "A working build you can click through, not a screenshot.",
                     href: sol.demoPath,
-                    cta: "Open the demo",
+                    cta: "Open the build",
                   }]
                 : []),
               {

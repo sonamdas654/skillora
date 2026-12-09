@@ -26,7 +26,7 @@ const signals = [
   },
   {
     icon: "globe",
-    title: "Real, working demos",
+    title: "Real, working builds",
     desc: "Every concept is a live, working sample you can explore before you commit — so you judge the quality yourself.",
   },
   {

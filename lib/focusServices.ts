@@ -78,7 +78,7 @@ export const focusServices: FocusService[] = [
       "Anyone who needs stock and orders in one place instead of a notebook",
     ],
     whatYouGet: [
-      "A store built around your actual catalogue, not a template demo",
+      "A store built around your actual catalogue, not a template",
       "Payment gateway connected and tested with real test transactions",
       "An admin panel you can add products and change prices in",
       "Order, customer and stock views that make sense without training",

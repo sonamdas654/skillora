@@ -10,8 +10,12 @@
 -- only for the brand name. The format works. Seven business types are
 -- covered; the obvious gaps with real demand in India are not.
 --
--- Each one here is anchored to a demo that already exists and that a reader
--- can open, which is the same thing the ranking articles do:
+-- Each one is anchored to a reference layout that already exists and that a
+-- reader can open, which is what the ranking articles do. The site's own
+-- /references page calls these "reference layouts" and "starting points", not
+-- demos: every build is customised to the client's content, brand and
+-- workflow, so wording that implies a throwaway dummy site misrepresents the
+-- work and undersells it.
 --
 --   real-estate-website-cost-india  -> /demo/web-realestate
 --   hotel-resort-website-india      -> /demo/web-local
@@ -42,7 +46,7 @@ insert into public.blog_posts
 values (
   'real-estate-website-cost-india',
   'Real Estate Website Cost in India: Listings, Site Visits & Leads',
-  'What a property website costs in India in 2026 — listings, photo galleries, site-visit booking and lead capture. Real guide prices, and a working demo you can open.',
+  'What a property website costs in India in 2026 — listings, photo galleries, site-visit booking and lead capture. Real guide prices, and a reference layout you can open.',
   '2026-12-09',
   8,
   'Website Development',
@@ -109,7 +113,7 @@ Almost certainly not. Buyers do not install an app to look at four projects. A f
   'website-development',
   'Get a property website quote',
   '/demo/web-realestate',
-  'Open the real estate demo',
+  'See the real estate reference layout',
   '["website-development-cost-india","how-small-businesses-get-more-leads-online","what-to-prepare-before-building-a-website"]'::jsonb,
   '[]'::jsonb,
   'published'
@@ -123,7 +127,7 @@ insert into public.blog_posts
 values (
   'hotel-resort-website-india',
   'Hotel & Resort Website in India: Direct Bookings, Not Commission',
-  'What a hotel or resort website costs in India, and how direct booking saves the 15-25% commission an OTA takes. Rooms, galleries, enquiry and payment — with a live demo.',
+  'What a hotel or resort website costs in India, and how direct booking saves the 15-25% commission an OTA takes. Rooms, galleries, enquiry and payment — with a reference layout you can open.',
   '2026-12-09',
   8,
   'Website Development',
@@ -181,7 +185,7 @@ Three to twenty days.
   'website-development',
   'Get a hotel website quote',
   '/demo/web-local',
-  'Open a local business demo',
+  'See the local business reference layout',
   '["restaurant-website-cost-india","google-business-profile-setup-guide","how-small-businesses-get-more-leads-online"]'::jsonb,
   '[]'::jsonb,
   'published'
@@ -195,7 +199,7 @@ insert into public.blog_posts
 values (
   'school-website-india',
   'School Website in India: Admissions, Fees & Parent Communication',
-  'What a school website costs in India — admission enquiries, online fee payment, notices and the mandatory disclosure page. Real guide prices and a working demo.',
+  'What a school website costs in India — admission enquiries, online fee payment, notices and the mandatory disclosure page. Real guide prices and a reference layout you can open.',
   '2026-12-09',
   9,
   'Website Development',
@@ -263,7 +267,7 @@ A school website does not win admissions on its own. Parents decide on reputatio
   'website-development',
   'Get a school website quote',
   '/demo/web-education',
-  'Open the education demo',
+  'See the education reference layout',
   '["coaching-institute-website-india","website-development-cost-india","what-to-prepare-before-building-a-website"]'::jsonb,
   '[]'::jsonb,
   'published'

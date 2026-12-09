@@ -304,7 +304,7 @@ export const caseStudies: CaseStudy[] = [
     timeline: "4–7 days",
     priceRange: "₹10,000–₹20,000",
     honestly:
-      "A concept build; the salon and its stylists are invented. The Instagram section in the demo is a visual stand-in rather than a live feed, since there is no real account behind it — on a real project it embeds the client's actual account.",
+      "A concept build; the salon and its stylists are invented. The Instagram section in this build is a visual stand-in rather than a live feed, since there is no real account behind it — on a real project it embeds the client's actual account.",
     relatedPosts: ["salon-booking-website-india", "what-to-prepare-before-building-a-website"],
     relatedStudies: ["a-gym-site-that-shows-the-price", "the-half-that-costs-the-money"],
   },
@@ -368,7 +368,7 @@ export const caseStudies: CaseStudy[] = [
     timeline: "12–20 days",
     priceRange: "₹28,000–₹60,000",
     honestly:
-      "The public demo is the storefront half only — catalogue, cart and checkout flow, with invented products. It does not process real payments and its admin panel is not exposed publicly, for obvious reasons. The point of this study is the part you cannot see in the demo, which is also the part that determines the price.",
+      "The public build is the storefront half only — catalogue, cart and checkout flow, with invented products. It does not process real payments and its admin panel is not exposed publicly, for obvious reasons. The point of this study is the part you cannot see in the build, which is also the part that determines the price.",
     relatedPosts: [
       "ecommerce-website-for-small-sellers-india",
       "website-vs-web-app",
@@ -387,7 +387,7 @@ export const caseStudies: CaseStudy[] = [
     industry: "Customer Support",
     serviceSlug: "ai-automation",
     summary:
-      "A concept support chatbot, and the case for a narrow scope and a mandatory human handover — including a frank account of what the public demo does and does not do.",
+      "A concept support chatbot, and the case for a narrow scope and a mandatory human handover — including a frank account of what the public build does and does not do.",
     readMinutes: 7,
     situation: [
       "Most customer messages a small business receives are the same handful of questions: what does it cost, are you open, where are you, can I book. Answering them by hand consumes hours a week and, worse, happens slowly — the message that arrives at eleven at night is answered at ten the next morning, by which point the customer has asked someone else.",
@@ -436,7 +436,7 @@ export const caseStudies: CaseStudy[] = [
     timeline: "7–14 days",
     priceRange: "₹15,000–₹40,000",
     honestly:
-      "The public demo is deliberately not an AI. It matches keywords against a small set of prepared replies, because a demo left open to the internet with a live model attached is a demo someone will make say something regrettable, and the running cost of an unmetered public model is not sensible for a portfolio piece. What the demo genuinely shows is the interaction design — the scope, the quick replies, the handover, the lead capture — which is the part that decides whether the bot works. A delivered project connects real language understanding behind exactly that structure.",
+      "The public build is deliberately not an AI. It matches keywords against a small set of prepared replies, because a build left open to the internet with a live model attached is one someone will make say something regrettable, and the running cost of an unmetered public model is not sensible for a portfolio piece. What it genuinely shows is the interaction design — the scope, the quick replies, the handover, the lead capture — which is the part that decides whether the bot works. A delivered project connects real language understanding behind exactly that structure.",
     relatedPosts: [
       "ai-chatbot-for-small-business-india",
       "ai-chatbot-data-privacy-checklist",
@@ -498,7 +498,7 @@ export const caseStudies: CaseStudy[] = [
     timeline: "5–10 days",
     priceRange: "₹8,000–₹25,000",
     honestly:
-      "The interactive demo on this site is a web rebuild of the dashboard layout with invented figures, so it can be explored in a browser without a Power BI licence or a login. Delivered work in this category is normally built in Power BI against the client's real export. The layout, the KPI choices and the single-control interaction are exactly what gets delivered; the technology behind the demo is not.",
+      "The interactive build on this site is a web rebuild of the dashboard layout with invented figures, so it can be explored in a browser without a Power BI licence or a login. Delivered work in this category is normally built in Power BI against the client's real export. The layout, the KPI choices and the single-control interaction are exactly what gets delivered; the technology behind it is not.",
     relatedPosts: ["signs-your-business-needs-a-dashboard", "how-ai-automation-saves-business-time"],
     relatedStudies: ["the-half-that-costs-the-money", "the-honest-limits-of-a-support-bot"],
   },

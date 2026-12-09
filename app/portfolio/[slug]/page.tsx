@@ -33,7 +33,7 @@ export async function generateMetadata({
   const item = getConceptBySlug(slug);
   if (!item) return {};
   return {
-    title: `${item.title} — Live Concept Demo`,
+    title: `${item.title} — Live Concept Build`,
     description: `Explore a live concept build by Skilloura: ${item.solution}`,
     alternates: { canonical: `/portfolio/${slug}` },
   };

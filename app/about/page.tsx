@@ -19,7 +19,7 @@ export const metadata: Metadata = {
 const values = [
   {
     title: "Honesty over hype",
-    desc: "We let the work and the process speak. Concept builds are shown as live, working demos, and everything is put in writing before you pay.",
+    desc: "We let the work and the process speak. Concept builds are shown as live pages you can open and click, and everything is put in writing before you pay.",
   },
   {
     title: "Clarity before commitment",

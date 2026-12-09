@@ -87,8 +87,8 @@ export async function generateMetadata({
   const isBespoke = id in DEMO_BY_ID;
 
   return {
-    title: `${title} — Live Concept Demo`,
-    description: `Explore a real, working concept demo by Skilloura: ${title}.`,
+    title: `${title} — Live Concept Build`,
+    description: `Explore a real, working concept build by Skilloura: ${title}.`,
     alternates: { canonical: `/demo/${id}` },
     ...(isBespoke ? {} : { robots: { index: false, follow: true } }),
   };

@@ -78,7 +78,7 @@ export default function ServicesTabs() {
               {picture && (
                 <Link
                   href={picture.demoRoute}
-                  aria-label={`Open the ${s.name} demo`}
+                  aria-label={`Open the ${s.name} build`}
                   // self-start matters: without it the flex parent stretches this
                   // link to the full row height and the ink background shows
                   // as a dark band under every picture.

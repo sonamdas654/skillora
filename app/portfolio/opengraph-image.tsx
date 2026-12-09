@@ -8,6 +8,6 @@ export default async function Image() {
   return renderOgImage({
     eyebrow: "Portfolio",
     title: "Concept builds you can open and click",
-    note: "Real, working demos",
+    note: "Real, working builds",
   });
 }

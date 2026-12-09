@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/solutions" },
   title: "Solutions by Industry — Websites & AI Systems",
   description:
-    "Ready-made, honest solutions for restaurants, gyms, salons and local businesses — websites, booking and WhatsApp automation with transparent pricing and live demos.",
+    "Ready-made, honest solutions for restaurants, gyms, salons and local businesses — websites, booking and WhatsApp automation with transparent pricing and live concept builds.",
 };
 
 /**

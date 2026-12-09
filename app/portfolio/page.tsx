@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/portfolio" },
   title: "Portfolio — Featured Work & Concepts",
   description:
-    "Explore live, working concept demos across websites, ecommerce, AI chatbots and dashboards — see exactly what Skilloura builds.",
+    "Explore live, working concept builds across websites, ecommerce, AI chatbots and dashboards — see exactly what Skilloura builds.",
 };
 
 const dbAccents = ["#2857ff", "#0fbf8f", "#f59e0b", "#a855f7", "#e11d48", "#ff6b35"];
