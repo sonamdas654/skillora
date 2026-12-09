@@ -43,15 +43,26 @@ export default function Logo({ size = "sm" }: { size?: "xs" | "sm" | "lg" }) {
         alt="Skilloura logo"
         width={903}
         height={560}
-        loading="eager"
-        // Deliberately NOT priority.
+        // Eager for the header lockup, lazy for the footer's.
         //
-        // It was, which emitted a <link rel=preload> for a full srcset up to
-        // 3840w — for a mark rendered at 120px in the header. On a 1.6 Mbps
-        // connection that preload competes directly with the hero poster,
-        // which IS the LCP element, and the homepage measured 3.44s LCP
-        // against a 2.5s target. The header logo can arrive a moment late;
-        // the hero cannot.
+        // priority was removed earlier because it emitted a <link rel=preload>
+        // for a srcset up to 3840w. What was missed is that in Next 16
+        // loading="eager" emits that preload too, so the built homepage still
+        // carried TWO of them with no priority anywhere in this file: one at
+        // imageSizes 120px for the header, and one at 90px for the FOOTER
+        // lockup at the very bottom of the page.
+        //
+        // Dropping it from both was tried and is wrong. imageSizes caps what
+        // the browser actually fetches, so the header's preload pulls a ~256w
+        // candidate, not 3840w — it was never the expensive one. Removing it
+        // measured the header logo painting 8,674ms after DOMContentLoaded on
+        // a 1.6 Mbps / 4x CPU profile: the brand mark missing for over eight
+        // seconds, to save a few kB.
+        //
+        // So only the footer's copy loses it. That one is below the fold on
+        // every page, where lazy is simply correct, and it has no business on
+        // the critical path.
+        loading={size === "xs" ? undefined : "eager"}
         sizes={size === "lg" ? "160px" : size === "xs" ? "90px" : "120px"}
         className={`${img} w-auto transition-transform duration-300 group-hover:scale-[1.03]`}
       />
