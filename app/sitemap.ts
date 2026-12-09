@@ -9,20 +9,28 @@ import { portfolioItems } from "@/lib/portfolio";
 import { caseStudies } from "@/lib/caseStudies";
 
 /**
- * Refresh on the same cadence as the content it lists.
+ * Render per request, so the sitemap can never advertise a different set of
+ * URLs than the site serves.
  *
- * Without this the sitemap is fully static: generated once at build time, with
- * its Supabase read served from .next/cache/fetch-cache on every later build.
- * Four articles were published and the sitemap kept listing 22 blog URLs while
- * /blog itself showed 26 — the same class of defect as the original bug here
- * (sitemap and pages disagreeing), just arriving through the cache instead of
- * through a different data source.
+ * `export const revalidate = 600` was here before and DID NOT WORK. Measured
+ * in production after three articles were inserted into Supabase:
  *
- * 600 matches app/blog/page.tsx and app/blog/[slug]/page.tsx, so a published
- * post appears in the listing, on its own page and in the sitemap within the
- * same window.
+ *   /blog         X-Nextjs-Prerender: 1  X-Nextjs-Stale-Time: 300  -> updated
+ *   /blog/<slug>  X-Nextjs-Prerender: 1  X-Nextjs-Stale-Time: 300  -> updated
+ *   /sitemap.xml  (no X-Nextjs-* headers at all)   Age: 1208       -> stale
+ *
+ * No prerender headers means Next emitted the sitemap as a plain static file
+ * at build time and Vercel serves it off the CDN, so the ISR revalidation path
+ * the 600 was meant to drive is never entered. It only ever refreshed when
+ * something else triggered a deploy — which is why the previous fix looked
+ * like it worked. The articles were live on /blog and absent from the sitemap
+ * for over 18 minutes of polling.
+ *
+ * force-dynamic is affordable here precisely because almost nobody fetches
+ * this file: it is one Supabase select per crawler visit, against a sitemap
+ * whose whole job is to be correct the moment a post is published.
  */
-export const revalidate = 600;
+export const dynamic = "force-dynamic";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const base = site.url;
