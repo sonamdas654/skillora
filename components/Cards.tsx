@@ -95,8 +95,8 @@ export function PackageCard({
       <Link
         href={
           serviceSlug
-            ? `/start-project?service=${serviceSlug}&package=${encodeURIComponent(pkg.name)}`
-            : `/start-project?package=${encodeURIComponent(pkg.name)}`
+            ? `/get-started?service=${serviceSlug}&package=${encodeURIComponent(pkg.name)}`
+            : `/get-started?package=${encodeURIComponent(pkg.name)}`
         }
         data-track="pricing_package_click"
         className={`mt-auto block rounded-pill px-4 py-2.5 text-center text-body-sm font-semibold transition-colors ${
@@ -179,7 +179,7 @@ export function PortfolioCard({ item }: { item: PortfolioItem }) {
                 <Icon name="arrow" className="size-4" />
               </Link>
               <Link
-                href={`/start-project?service=${serviceSlug}`}
+                href={`/get-started?service=${serviceSlug}`}
                 data-track="portfolio_cta_click"
                 className="mt-2 tap-safe flex items-center justify-center text-body-sm font-semibold text-ink-soft transition-colors hover:text-brand"
               >
@@ -188,7 +188,7 @@ export function PortfolioCard({ item }: { item: PortfolioItem }) {
             </>
           ) : (
             <Link
-              href={`/start-project?service=${serviceSlug}`}
+              href={`/get-started?service=${serviceSlug}`}
               data-track="portfolio_cta_click"
               className="inline-flex items-center gap-1.5 text-body-sm font-semibold text-brand"
             >

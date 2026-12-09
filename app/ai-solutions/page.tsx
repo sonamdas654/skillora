@@ -37,7 +37,7 @@ export default function AiSolutionsPage() {
           />
         }
         actions={
-          <Link href="/start-project?service=ai-automation" className="inline-flex items-center gap-2 rounded-pill bg-brand px-6 py-3.5 text-body-base font-semibold text-on-brand shadow-brand transition-colors hover:bg-brand-deep">
+          <Link href="/get-started?service=ai-automation" className="inline-flex items-center gap-2 rounded-pill bg-brand px-6 py-3.5 text-body-base font-semibold text-on-brand shadow-brand transition-colors hover:bg-brand-deep">
             Scope an AI system
             <Icon name="arrow" className="size-4" />
           </Link>
@@ -84,7 +84,7 @@ export default function AiSolutionsPage() {
                 </p>
 
                 <Link
-                  href="/start-project?service=ai-automation"
+                  href="/get-started?service=ai-automation"
                   className="mt-auto pt-5 inline-flex items-center gap-1.5 text-body-sm font-semibold text-brand hover:text-brand-deep"
                 >
                   Discuss this system <Icon name="arrow" className="size-4" />
@@ -157,7 +157,7 @@ export default function AiSolutionsPage() {
               The sprint fee is fully adjusted into your project cost if you go ahead with the build.
             </p>
             <Link
-              href="/start-project?service=ai-automation&package=Discovery%20Sprint"
+              href="/get-started?service=ai-automation&package=Discovery%20Sprint"
               className="mt-6 tap-safe inline-flex items-center gap-2 rounded-full bg-brand px-6 py-3 text-body-sm font-bold text-white hover:bg-brand-deep transition-colors"
             >
               Ask about a discovery sprint <Icon name="arrow" className="size-4" />

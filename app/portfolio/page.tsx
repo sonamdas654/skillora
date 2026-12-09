@@ -116,7 +116,7 @@ export default async function PortfolioPage() {
           />
         }
         actions={
-          <Link href="/start-project" className="inline-flex items-center gap-2 rounded-pill bg-brand px-6 py-3.5 text-body-base font-semibold text-on-brand shadow-brand transition-colors hover:bg-brand-deep">
+          <Link href="/get-started" className="inline-flex items-center gap-2 rounded-pill bg-brand px-6 py-3.5 text-body-base font-semibold text-on-brand shadow-brand transition-colors hover:bg-brand-deep">
             Start a build like these
             <Icon name="arrow" className="size-4" />
           </Link>

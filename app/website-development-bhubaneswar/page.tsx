@@ -116,7 +116,7 @@ export default function BhubaneswarPage() {
         actions={
           <>
             <Link
-              href="/start-project"
+              href="/get-started"
               className="inline-flex min-h-12 items-center gap-2 rounded-pill bg-brand px-6 py-3.5 text-body-base font-semibold text-on-brand shadow-brand transition-colors hover:bg-brand-deep"
             >
               Get my written scope <Icon name="arrow" className="size-4" />

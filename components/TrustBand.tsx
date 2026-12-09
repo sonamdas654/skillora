@@ -78,7 +78,7 @@ export default function TrustBand() {
           </div>
         </div>
         <Link
-          href="/start-project"
+          href="/get-started"
           className="shrink-0 rounded-full bg-brand px-5 py-2.5 text-body-sm font-semibold text-white transition-colors hover:bg-brand-deep"
         >
           Start your project

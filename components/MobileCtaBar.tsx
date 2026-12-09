@@ -49,7 +49,7 @@ export default function MobileCtaBar() {
   const waMessage = service
     ? `Hi! I'm interested in ${service.name}. Can we discuss?`
     : "Hi! I want to discuss a project with Skilloura.";
-  const quoteHref = service ? `/start-project?service=${service.slug}` : "/start-project";
+  const quoteHref = service ? `/get-started?service=${service.slug}` : "/get-started";
 
   return (
     <div

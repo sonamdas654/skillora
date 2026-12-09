@@ -129,7 +129,7 @@ export default function EstimateTeaser() {
             writing before any payment.
           </p>
           <Link
-            href={`/start-project?service=${service.slug}`}
+            href={`/get-started?service=${service.slug}`}
             className="mt-4 inline-flex w-full items-center justify-center gap-2 rounded-full bg-brand px-5 py-3 text-body-sm font-bold text-white shadow-[0_10px_24px_-10px_rgba(40,87,255,0.8)] hover:bg-brand-deep transition-colors"
           >
             Get exact quote <Icon name="arrow" className="size-4" />

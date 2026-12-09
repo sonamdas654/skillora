@@ -86,7 +86,7 @@ export default function HowItWorksPage() {
         }
         subtitle="Most freelance projects fail because of unclear requirements and verbal promises. This process fixes both — from the first click to final delivery."
         actions={
-          <Link href="/start-project" className="inline-flex items-center gap-2 rounded-pill bg-brand px-6 py-3.5 text-body-base font-semibold text-on-brand shadow-brand transition-colors hover:bg-brand-deep">
+          <Link href="/get-started" className="inline-flex items-center gap-2 rounded-pill bg-brand px-6 py-3.5 text-body-base font-semibold text-on-brand shadow-brand transition-colors hover:bg-brand-deep">
             Start step one
             <Icon name="arrow" className="size-4" />
           </Link>
@@ -230,7 +230,7 @@ export default function HowItWorksPage() {
               written quotation.
             </p>
             <Link
-              href="/start-project"
+              href="/get-started"
               className="mt-7 inline-flex items-center gap-2 rounded-full bg-surface px-7 py-3.5 text-body-base font-bold text-brand hover:scale-105 transition-transform"
             >
               Submit Project Requirement <Icon name="arrow" className="size-5" />

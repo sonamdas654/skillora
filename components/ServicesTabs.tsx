@@ -106,7 +106,7 @@ export default function ServicesTabs() {
               </p>
               <div className="mt-4 flex flex-wrap items-center gap-x-5 gap-y-2">
                 <Link
-                  href={`/start-project?service=${s.slug}`}
+                  href={`/get-started?service=${s.slug}`}
                   className="inline-flex items-center gap-2 rounded-pill bg-brand px-5 py-2.5 text-body-sm font-semibold text-on-brand transition-colors hover:bg-brand-deep"
                 >
                   Get a project plan

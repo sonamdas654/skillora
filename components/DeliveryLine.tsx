@@ -61,14 +61,14 @@ const steps = [
 ];
 
 const services = [
-  { icon: "code", title: "Web Application Software", copy: "Custom web apps for your business", href: "/start-project?service=custom-software" },
-  { icon: "clock", title: "Booking Systems", copy: "Appointments, rentals and meetings", href: "/start-project?service=website-development" },
-  { icon: "globe", title: "Business Websites", copy: "Modern, fast and SEO ready", href: "/start-project?service=website-development" },
-  { icon: "smartphone", title: "Mobile Apps", copy: "Android and iOS applications", href: "/start-project?service=mobile-app-development" },
-  { icon: "bot", title: "AI Chatbots", copy: "Support, sales and automation", href: "/start-project?service=ai-automation" },
-  { icon: "briefcase", title: "Ecommerce Stores", copy: "Sell products and grow online", href: "/start-project?service=website-development" },
-  { icon: "whatsapp", title: "WhatsApp Automation", copy: "Automate enquiries and support", href: "/start-project?service=ai-automation" },
-  { icon: "palette", title: "Logo & Branding", copy: "Logo, identity and brand design", href: "/start-project?service=logo-branding" },
+  { icon: "code", title: "Web Application Software", copy: "Custom web apps for your business", href: "/get-started?service=custom-software" },
+  { icon: "clock", title: "Booking Systems", copy: "Appointments, rentals and meetings", href: "/get-started?service=website-development" },
+  { icon: "globe", title: "Business Websites", copy: "Modern, fast and SEO ready", href: "/get-started?service=website-development" },
+  { icon: "smartphone", title: "Mobile Apps", copy: "Android and iOS applications", href: "/get-started?service=mobile-app-development" },
+  { icon: "bot", title: "AI Chatbots", copy: "Support, sales and automation", href: "/get-started?service=ai-automation" },
+  { icon: "briefcase", title: "Ecommerce Stores", copy: "Sell products and grow online", href: "/get-started?service=website-development" },
+  { icon: "whatsapp", title: "WhatsApp Automation", copy: "Automate enquiries and support", href: "/get-started?service=ai-automation" },
+  { icon: "palette", title: "Logo & Branding", copy: "Logo, identity and brand design", href: "/get-started?service=logo-branding" },
 ];
 
 const details = [

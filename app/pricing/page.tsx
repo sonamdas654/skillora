@@ -84,7 +84,7 @@ export default function PricingPage() {
               minPrice: pkg.price.replace(/[^\d]/g, "") || undefined,
               valueAddedTaxIncluded: false,
             },
-            url: `${site.url}/start-project?service=${service.slug}`,
+            url: `${site.url}/get-started?service=${service.slug}`,
           })),
         }))}
       />
@@ -119,7 +119,7 @@ export default function PricingPage() {
           />
         }
         actions={
-          <Link href="/start-project" className="inline-flex items-center gap-2 rounded-pill bg-brand px-6 py-3.5 text-body-base font-semibold text-on-brand shadow-brand transition-colors hover:bg-brand-deep">
+          <Link href="/get-started" className="inline-flex items-center gap-2 rounded-pill bg-brand px-6 py-3.5 text-body-base font-semibold text-on-brand shadow-brand transition-colors hover:bg-brand-deep">
             Get your exact quote
             <Icon name="arrow" className="size-4" />
           </Link>

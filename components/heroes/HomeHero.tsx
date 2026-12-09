@@ -52,7 +52,7 @@ export default function HomeHero() {
             </p>
 
             <div className="rise mt-7 grid gap-3 sm:flex sm:flex-wrap" style={{ ["--rise-delay" as string]: "230ms" }}>
-              <Link href="/start-project" className="inline-flex min-h-12 items-center justify-center gap-3 rounded-pill bg-brand px-6 py-3.5 text-body-base font-semibold text-on-brand shadow-brand transition hover:-translate-y-0.5 hover:bg-brand-deep">
+              <Link href="/get-started" className="inline-flex min-h-12 items-center justify-center gap-3 rounded-pill bg-brand px-6 py-3.5 text-body-base font-semibold text-on-brand shadow-brand transition hover:-translate-y-0.5 hover:bg-brand-deep">
                 Get my written scope <Icon name="arrow" className="size-4" />
               </Link>
               <a href={whatsappLink("Hi! I'd like to discuss a project with Skilloura.")} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center justify-center gap-2.5 rounded-pill border border-line-strong bg-surface/85 px-6 py-3.5 text-body-base font-semibold text-ink shadow-e1 backdrop-blur transition hover:-translate-y-0.5 hover:border-brand hover:text-brand">

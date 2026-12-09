@@ -119,7 +119,7 @@ export default function Footer() {
 
           <div className="flex flex-wrap items-center gap-3">
             <Link
-              href="/start-project"
+              href="/get-started"
               className="inline-flex items-center gap-2 rounded-pill bg-signal px-6 py-3.5 text-body-base font-semibold text-surface-ink transition-transform hover:scale-[1.02]"
             >
               Start my project

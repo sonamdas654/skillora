@@ -88,7 +88,7 @@ export default function RoiCalculator() {
             depend on the exact workflow, which we confirm in writing before any payment.
           </p>
           <Link
-            href="/start-project?service=ai-automation"
+            href="/get-started?service=ai-automation"
             className="mt-4 inline-flex items-center justify-center gap-2 rounded-full bg-brand px-5 py-2.5 text-body-sm font-bold text-white hover:bg-brand-deep transition-colors"
           >
             Get a real quote <Icon name="arrow" className="size-4" />

@@ -480,7 +480,7 @@ export default async function HomePage() {
                   standards before starting.
                 </p>
                 <Link
-                  href="/start-project"
+                  href="/get-started"
                   className="mt-6 tap-safe inline-flex items-center gap-2 rounded-full bg-accent px-6 py-3 text-body-sm font-semibold text-white hover:bg-accent-deep transition-colors"
                 >
                   Start your project <Icon name="arrow" className="size-4" />

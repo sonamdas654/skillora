@@ -50,7 +50,7 @@ export default function DemoChrome({
               All work
             </Link>
             <Link
-              href={`/start-project?service=${serviceSlug}`}
+              href={`/get-started?service=${serviceSlug}`}
               className="rounded-pill bg-signal px-3.5 py-1.5 text-body-sm font-semibold text-surface-ink"
             >
               Build something like this
@@ -76,7 +76,7 @@ export default function DemoChrome({
           </p>
           <div className="mt-7 flex flex-wrap gap-3">
             <Link
-              href={`/start-project?service=${serviceSlug}`}
+              href={`/get-started?service=${serviceSlug}`}
               className="inline-flex items-center gap-2 rounded-pill bg-brand px-6 py-3.5 text-body-base font-semibold text-on-brand shadow-brand transition-colors hover:bg-brand-deep"
             >
               Get a written scope

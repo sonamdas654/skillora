@@ -54,13 +54,13 @@ export default function ContactPage() {
                 icon: "file",
                 title: "Written scope",
                 body: "Answer a short form and get deliverables, price and dates in writing.",
-                href: "/start-project",
+                href: "/get-started",
               },
             ]}
           />
         }
         actions={
-          <Link href="/start-project" className="inline-flex items-center gap-2 rounded-pill bg-brand px-6 py-3.5 text-body-base font-semibold text-on-brand shadow-brand transition-colors hover:bg-brand-deep">
+          <Link href="/get-started" className="inline-flex items-center gap-2 rounded-pill bg-brand px-6 py-3.5 text-body-base font-semibold text-on-brand shadow-brand transition-colors hover:bg-brand-deep">
             Get a written scope
             <Icon name="arrow" className="size-4" />
           </Link>
@@ -80,7 +80,7 @@ export default function ContactPage() {
                 <h3 className="text-title-2 text-ink">Send a message</h3>
                 <p className="mb-6 mt-1.5 text-body-sm text-ink-soft">
                   For general questions. Project requirements get better results through the{" "}
-                  <Link href="/start-project" className="font-semibold text-brand underline underline-offset-2">
+                  <Link href="/get-started" className="font-semibold text-brand underline underline-offset-2">
                     smart form
                   </Link>
                   .
@@ -134,7 +134,7 @@ export default function ContactPage() {
               </div>
 
               <Link
-                href="/start-project"
+                href="/get-started"
                 className="card-lift rounded-card border border-line bg-surface p-5 shadow-e1"
               >
                 <span className="grid size-10 place-items-center rounded-chip bg-brand-soft text-brand">
@@ -178,7 +178,7 @@ export default function ContactPage() {
                 <ul className="mt-3 space-y-2 text-body-sm text-ink-soft">
                   <li>
                     <span className="font-semibold text-ink">New project:</span>{" "}
-                    <Link href="/start-project" className="font-medium text-brand underline underline-offset-2">smart project form</Link>
+                    <Link href="/get-started" className="font-medium text-brand underline underline-offset-2">smart project form</Link>
                   </li>
                   <li>
                     <span className="font-semibold text-ink">Existing client — support &amp; billing:</span>{" "}

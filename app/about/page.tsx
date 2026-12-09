@@ -87,7 +87,7 @@ export default function AboutPage() {
                 icon: "file",
                 title: "Written scope first",
                 body: "Deliverables, price and dates in writing before any payment. Replies within 24 hours.",
-                href: "/start-project",
+                href: "/get-started",
               },
             ]}
           />

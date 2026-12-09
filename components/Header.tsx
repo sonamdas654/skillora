@@ -184,7 +184,7 @@ export default function Header() {
             WhatsApp
           </a>
           <Link
-            href="/start-project"
+            href="/get-started"
             className="rounded-pill bg-brand px-5 py-2.5 text-body-sm font-semibold text-on-brand shadow-brand transition-colors hover:bg-brand-deep"
           >
             Get a written scope
@@ -288,7 +288,7 @@ export default function Header() {
 
           <div className="sticky bottom-0 grid grid-cols-[1fr_auto] gap-2.5 border-t border-line bg-surface/95 p-4 backdrop-blur-xl">
             <Link
-              href="/start-project"
+              href="/get-started"
               className="rounded-pill bg-brand px-5 py-3.5 text-center text-body-base font-semibold text-on-brand shadow-brand"
             >
               Get a written scope

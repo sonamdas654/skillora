@@ -80,7 +80,7 @@ export default async function SolutionPage({
         actions={
           <>
             <Link
-              href={`/start-project?service=${sol.serviceSlug}`}
+              href={`/get-started?service=${sol.serviceSlug}`}
               className="inline-flex items-center gap-2 rounded-pill bg-brand px-6 py-3.5 text-body-base font-semibold text-on-brand shadow-brand transition-colors hover:bg-brand-deep"
             >
               Get my project plan
@@ -112,7 +112,7 @@ export default async function SolutionPage({
                 icon: "file",
                 title: `From ${sol.priceFrom}`,
                 body: `Typically ${sol.timeline}. Written scope before any payment.`,
-                href: "/start-project",
+                href: "/get-started",
                 cta: "Get an exact quote",
               },
               ...sol.included.slice(0, 1).map((inc) => ({

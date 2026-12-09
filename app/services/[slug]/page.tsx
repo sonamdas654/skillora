@@ -73,7 +73,7 @@ export default async function ServiceDetailPage({
   const service = resolveService(slug);
   if (!service) notFound();
 
-  const startHref = `/start-project?service=${service.slug}`;
+  const startHref = `/get-started?service=${service.slug}`;
 
   // A focus page links up to its parent category; a category links down to
   // the focused pages beneath it. Without this the eight focus pages would be
@@ -126,7 +126,7 @@ export default async function ServiceDetailPage({
               icon: ["file", "briefcase", "spark"][i] ?? "file",
               title: pkg.name,
               body: `${pkg.price}${pkg.delivery ? ` · ${pkg.delivery}` : ""}`,
-              href: `/start-project?service=${service.slug}&package=${encodeURIComponent(pkg.name)}`,
+              href: `/get-started?service=${service.slug}&package=${encodeURIComponent(pkg.name)}`,
               cta: "Start with this package",
             }))}
           />
