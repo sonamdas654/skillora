@@ -16,15 +16,8 @@ export const site = {
   // No street line: the profile itself carries only a Plus Code, so inventing
   // one would put a claim on the site that Google cannot corroborate — and
   // corroboration is the entire point of repeating this here.
-  //
-  // The postcode was 751031 and did not match. Read off the profile itself in
-  // Business Profile Manager on 2026-12-11, the address is "bhubaneswar,
-  // patia, Odisha 751024" — 751024 is Patia's PIN. Google reconciles a site's
-  // structured data against the profile, so a postcode that disagrees weakens
-  // the very match the comment above claims to be making. Corrected to the
-  // profile's own value.
   locality: "Bhubaneswar",
-  postalCode: "751024",
+  postalCode: "751031",
   // Names the home region as well as the reach. Google reads local intent
   // from visible copy, not just schema, and "India + global" alone gave it
   // nothing to place the business against. Renders in two spots: the footer

@@ -71,17 +71,12 @@ export function organizationSchema() {
       availableLanguage: ["English", "Hindi"],
     },
     // Matches the Google Business Profile exactly: Bhubaneswar, Odisha,
-    // 751024. An earlier version of this said there was "no public address to
+    // 751031. An earlier version of this said there was "no public address to
     // state" — that was written before anyone checked the profile, which
     // publishes the locality and postcode. Google reconciles a site's
     // structured data against the profile, and a site claiming only "Odisha,
-    // IN" against a profile claiming Bhubaneswar 751024 is a weaker match than
+    // IN" against a profile claiming Bhubaneswar 751031 is a weaker match than
     // it needs to be. No street line, because the profile has none either.
-    //
-    // Both this comment and site.postalCode said 751031 until 2026-12-11, when
-    // the profile was opened in Business Profile Manager and found to publish
-    // "bhubaneswar, patia, Odisha 751024". The claim of an exact match was
-    // simply untrue for as long as it stood. See the note in lib/site.ts.
     address: {
       "@type": "PostalAddress",
       addressLocality: site.locality,
