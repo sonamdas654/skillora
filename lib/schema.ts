@@ -95,6 +95,17 @@ export function organizationSchema() {
       image: `${BASE}/sonam-das-founder-skilloura.webp`,
       alumniOf: { "@type": "CollegeOrUniversity", name: "BITS Pilani" },
       worksFor: { "@id": `${BASE}/#organization` },
+      // The one third-party profile of the founder that already exists and is
+      // already crawlable: github.com/sonamdas654 is public, its display name
+      // is "Skilloura" and its website field is https://www.skilloura.com/.
+      // It belongs on the Person rather than the Organization, because it is a
+      // personal account, not a company org account — github.com/skilloura is
+      // an unrelated empty organization created in December 2024.
+      //
+      // This is a genuine off-site mention of the correct spelling pointing at
+      // the site, which is the signal the spell correction needs. Checked
+      // 2026-12-11 via the GitHub API.
+      sameAs: ["https://github.com/sonamdas654"],
     },
     // The Business Profile itself, not just its review form. The review link
     // is a call to action; this is the entity, and it is the one third-party
