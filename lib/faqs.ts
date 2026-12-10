@@ -104,4 +104,16 @@ export const allFaqs: Faq[] = [
     q: "Can I request changes after delivery?",
     a: "Yes. Changes within your included revisions are completed before final delivery. After delivery, new changes are quoted as a small task or covered under a maintenance plan.",
   },
+  // Last deliberately: it is the only entry here that answers a question about
+  // the company rather than about buying from it, and it exists for a reader
+  // who searched the name and landed on a page full of other companies.
+  //
+  // It also reaches Google as data. allFaqs feeds faqSchema() on /faq, so this
+  // question and answer ship inside FAQPage structured data — a second,
+  // machine-readable place where the two spellings are stated to be different
+  // businesses. See the matching paragraph in app/about/page.tsx for why.
+  {
+    q: "Is Skilloura the same as Skillora?",
+    a: "No — they are different. Skilloura is spelled with a U, from “Skill + Aura”. Skillora, without the U, is an unrelated name used by several other companies. If you searched for Skilloura and were shown results for Skillora, the search engine corrected your spelling. Skilloura is a digital services company founded by Sonam Das, based in Bhubaneswar, Odisha, building websites, apps and AI automation. The official website is www.skilloura.com.",
+  },
 ];

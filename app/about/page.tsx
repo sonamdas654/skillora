@@ -123,6 +123,34 @@ export default function AboutPage() {
                 The tagline says it all:{" "}
                 <em className="font-accent text-ink">{site.tagline}</em>
               </p>
+              {/*
+                The spelling, written out in crawlable copy.
+
+                Google answers a search for "skilloura" with "These are results
+                for skillora" and rewrites the query — nine established entities
+                hold that spelling (skillora.ai, skillora.co.in,
+                skillora.services, skilloraacademy.in, skillora.live,
+                skillorai.in, skilloraindia.com, a LinkedIn page, a Play Store
+                app) and one letter separates them from this business. Commit
+                537505d supplied the structured-data half of the answer
+                (legalName, alternateName, knowsAbout, foundingLocation,
+                sameAs). This is the other half: before this paragraph the
+                string "Skillora" appeared nowhere a crawler could read it —
+                only inside source comments. A spell correction is dropped once
+                Google is confident the rarer term names a real, distinct
+                entity, and the page that explains the name is where a reader
+                looking for that distinction would expect to find it.
+              */}
+              <p className="border-l-2 border-line-strong pl-5 text-body-base">
+                <strong className="font-semibold text-ink">
+                  The spelling is Skilloura — with a U, from Aura.
+                </strong>{" "}
+                It is often mistyped as &ldquo;Skillora&rdquo;, and search
+                engines frequently correct it to that. Skillora is a different
+                name used by several unrelated companies. Skilloura is this
+                company: a digital services business founded by Sonam Das and
+                operating from Bhubaneswar, Odisha.
+              </p>
             </div>
           </Reveal>
         </div>
